@@ -22,31 +22,20 @@ A modern React application for the courier service built with TypeScript, Redux 
 ### Installation
 
 1. **Install dependencies**
-   \`\`\`bash
    npm install
-   \`\`\`
 
 2. **Environment Setup**
-   \`\`\`bash
-   cp .env.example .env
-   \`\`\`
-
    Update the `.env` file:
-   \`\`\`env
    VITE_API_URL=http://localhost:5000/api
    VITE_APP_NAME=Courier Service
-   \`\`\`
 
 3. **Start the development server**
-   \`\`\`bash
    npm run dev
-   \`\`\`
 
 The application will start on `http://localhost:3000`
 
 ## Project Structure
 
-\`\`\`
 src/
 ├── components/ # Reusable UI components
 ├── pages/ # Page components
@@ -56,7 +45,6 @@ src/
 ├── types/ # TypeScript type definitions
 ├── utils/ # Utility functions
 └── styles/ # Global styles
-\`\`\`
 
 ## Features Overview
 
