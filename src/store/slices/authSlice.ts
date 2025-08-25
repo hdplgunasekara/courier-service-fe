@@ -41,7 +41,7 @@ export const register = createAsyncThunk(
   async (userData: RegisterData, { rejectWithValue }) => {
     try {
       const response: any = await authAPI.register(userData);
-      localStorage.setItem("token", response.data.token);
+      localStorage.setItem("token", response.data.data.token);
       return response.data;
     } catch (error: any) {
       return rejectWithValue(
